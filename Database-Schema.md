@@ -6,4 +6,4 @@
 | password_digest | string    | not null                  |   |   |
 | session_token   | string    | not null, unique, indexed |   |   |
 | created_at      | datetime  | not null                  |   |   |
-| updated_at      | datetime  | not null                  |   |   |
+| updated_at      | datetime  | not null                  
