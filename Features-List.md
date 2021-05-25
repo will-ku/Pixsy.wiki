@@ -1,7 +1,7 @@
 ## Minimum Viable Product
 
 - New account creation, login (including guest/demo login)
-- A production README
+- Production README
 - Hosting on Heroku
 - Feature 1: Product Listings
 - Feature 2: Shopping Cart
