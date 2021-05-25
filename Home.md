@@ -1,5 +1,7 @@
-Welcome to the *** wiki! *** 
+## Welcome to the *** wiki! 
+### *** is a clone of popular global online marketplace, Etsy.
 
-Links:
+
+## *** Design Documents:
 * [MVP List](https://github.com/will-ku/Etsy-clone/wiki/Features-List)
 * [Database Schema](https://github.com/will-ku/Etsy-clone/wiki/Database-Schema)
