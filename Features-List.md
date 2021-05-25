@@ -1,4 +1,4 @@
-## MVP
+## Minimim Viable Product
 
 - New account creation, login (including guest/demo login)
 - A production README
