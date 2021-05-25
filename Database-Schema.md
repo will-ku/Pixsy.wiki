@@ -1,4 +1,4 @@
-| Column          | Data Type | Details                   |
+| column          | data type | details                   |
 |-----------------|-----------|---------------------------|
 | id              | integer   | not null                  |
 | name            | string    | not null                  |
