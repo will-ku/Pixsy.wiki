@@ -1,5 +1,5 @@
-|      Column     | Data Type |          Details          |
-|:---------------:|:---------:|:-------------------------:|
+| Column          | Data Type | Details                   |
+|-----------------|-----------|---------------------------|
 | id              | integer   | not null                  |
 | name            | string    | not null                  |
 | email           | string    | not null, indexed, unique |
