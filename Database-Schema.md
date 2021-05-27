@@ -34,14 +34,25 @@
 | column name | data type | details |
 |:-|:-|:-|
 | `id` | integer | not null |
-| `user_id` | integer | not null, unique, indexed |
+| `cart_id` | integer | not null, unique, indexed |
 | `product_id` | integer | not null, unique, indexed |
 | `quantity` | integer | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
 
-* index on: `user_id, unique: true`
+* index on: `cart_id, unique: true`
 * index on: `product_id, unique: true`
+
+## ` carts `
+
+| column name | data type | details |
+|:-|:-|:-|
+| `id` | integer | not null |
+| `user_id` | integer | not null, indexed |
+| `created_at` | datetime | not null |
+| `updated_at` | datetime | not null |
+
+* index on: `user_id`
 
 ## ` reviews `
 
