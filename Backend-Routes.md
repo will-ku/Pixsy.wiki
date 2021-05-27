@@ -1,0 +1,41 @@
+## HTML
+
+* `GET /` `StaticPagesController#root`
+
+
+## API Endpoints
+
+
+### users
+
+* `GET /api/users` - return user's profile
+* `POST /api/users` - sign up new user
+
+### session
+
+* `POST /api/session` - log in user
+* `DELETE /api/session` - log out user
+
+### products
+
+* `GET /api/products` - return all product listings
+* `GET /api/products/:id` - return detailed view of individual product listing
+
+### cart_items
+
+* `POST /api/cart` - add cart items to cart
+* `PATCH /api/cart/:id` - update cart items in user's cart
+* `DELETE /api/cart/:id` - delete cart items in user's cart
+
+### carts
+
+* `GET /api/cart/:id` - return individual user's cart
+* `POST /api/cart` - add items to cart
+* `PATCH /api/cart/:id` - update items in users cart
+* `DELETE /api/cart/:id` - delete items in users cart
+
+### reviews
+
+* `POST /api/reviews/` - create new review
+* `PATCH /api/reviews/:id` - edit existing review
+* `DELETE /api/reviews/:id` - delete existing review
