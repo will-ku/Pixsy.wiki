@@ -1,5 +1,5 @@
 ## Welcome to the Zesty wiki! 
-Zesty is a clone of popular global online marketplace, Etsy.
+Zesty is a clone of popular e-commerce platform, Etsy.
 
 
 ## Design Documents:
