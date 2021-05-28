@@ -1,3 +1,5 @@
+Zesty is a clone of popular e-commerce platform, Etsy.
+
 ## Minimum Viable Product
 
 - New account creation, login (including guest/demo login)
