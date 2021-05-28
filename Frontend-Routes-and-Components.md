@@ -8,7 +8,8 @@
   * `ProductIndex`
     * `ProductIndexItem`
 * `/products/:productId`
-  * `Productshow`
+  * `ProductShow`
+  * `ProductReviewsIndex`
 * `/cart`
   * `CartIndex`
     * `CartIndexItem`
