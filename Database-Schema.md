@@ -12,6 +12,9 @@
 
 * index on: `email, unique: true`
 * index on: `session_token, unique: true`
+* association: `has_one` `cart`
+* association: `has_many` `products_listings`
+* association: `has_many` `reviews`
 
 ## ` products `
 
@@ -28,6 +31,8 @@
 
 * index on: `seller_id, unique: true`
 * index on: `product_id, unique: true`
+* association: `belongs_to` `seller`
+* association: `has_many` `reviews`
 
 ## ` cart_items `
 
@@ -42,6 +47,8 @@
 
 * index on: `cart_id, unique: true`
 * index on: `product_id, unique: true`
+* association: `belongs_to` `product`
+* association: `has_one` `cart`
 
 ## ` carts `
 
@@ -53,6 +60,7 @@
 | `updated_at` | datetime | not null |
 
 * index on: `user_id`
+* association: `has_many` `cart_items`
 
 ## ` reviews `
 
@@ -68,6 +76,8 @@
 
 * index on: `reviewer_id, unique: true`
 * index on: `product_id, unique: true`
+* association: `belongs_to` `reviewer`
+* association: `belongs_to` `product`
 
 ## ` category `
 
@@ -77,6 +87,8 @@
 | `category_name` | string | not null |
 | `created_at` | datetime | not null |
 | `updated_at` | datetime | not null |
+
+* association: `has_many` `products`
 
 ## ` favorites `
 
@@ -91,3 +103,4 @@
 
 * index on: `user_id, unique: true`
 * index on: `product_id, unique: true`
+* association: `belongs_to` `user`
