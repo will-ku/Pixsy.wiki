@@ -23,16 +23,13 @@
 
 ### cart_items
 
-* `POST /api/cart` - add cart items to cart
-* `PATCH /api/cart/:id` - update cart items in user's cart
-* `DELETE /api/cart/:id` - delete cart items in user's cart
+* `POST /api/cart_items` - create cart item
+* `PATCH /api/cart_items/:id` - update cart items in user's cart
+* `DELETE /api/cart_items/:id` - delete cart items in user's cart
 
 ### carts
 
-* `GET /api/cart/:id` - return individual user's cart
-* `POST /api/cart` - add items to cart
-* `PATCH /api/cart/:id` - update items in users cart
-* `DELETE /api/cart/:id` - delete items in users cart
+* `GET /api/carts/:id` - return individual user's cart
 
 ### reviews
 
